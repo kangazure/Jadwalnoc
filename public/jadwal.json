@@ -142,418 +142,69 @@
  },
  "bulan": {
   "2026-11": {
-   "1": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Rufli"
-    ]
-   },
-   "2": {
-    "pagi": [
-     "Rufli"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Sandi"
-    ]
-   },
-   "3": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Rizky"
-    ]
-   },
-   "4": {
-    "pagi": [
-     "Rizky",
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": []
-   },
-   "5": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": [
-     "Yanto"
-    ]
-   },
-   "6": {
-    "pagi": [
-     "Yanto",
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": []
-   },
-   "7": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Rufli"
-    ]
-   },
-   "8": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Rizky"
-    ]
-   },
-   "9": {
-    "pagi": [
-     "Rizky"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Sandi"
-    ]
-   },
-   "10": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": [
-     "Yanto"
-    ]
-   },
-   "11": {
-    "pagi": [
-     "Yanto",
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": []
-   },
-   "12": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Rufli"
-    ]
-   },
-   "13": {
-    "pagi": [
-     "Rufli",
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": []
-   },
-   "14": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Rizky"
-    ]
-   },
-   "15": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": [
-     "Yanto"
-    ]
-   },
-   "16": {
-    "pagi": [
-     "Yanto"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": [
-     "Sandi"
-    ]
-   },
-   "17": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Rufli"
-    ]
-   },
-   "18": {
-    "pagi": [
-     "Rufli",
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": []
-   },
-   "19": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Rizky"
-    ]
-   },
-   "20": {
-    "pagi": [
-     "Rizky",
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": []
-   },
-   "21": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": [
-     "Yanto"
-    ]
-   },
-   "22": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Rufli"
-    ]
-   },
-   "23": {
-    "pagi": [
-     "Rufli"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Sandi"
-    ]
-   },
-   "24": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Rizky"
-    ]
-   },
-   "25": {
-    "pagi": [
-     "Rizky",
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": []
-   },
-   "26": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": [
-     "Yanto"
-    ]
-   },
-   "27": {
-    "pagi": [
-     "Yanto",
-     "Sandi"
-    ],
-    "sore": [
-     "Rizky"
-    ],
-    "malam": [
-     "Rufli"
-    ],
-    "libur": []
-   },
-   "28": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Yanto"
-    ],
-    "malam": [
-     "Rizky"
-    ],
-    "libur": [
-     "Rufli"
-    ]
-   },
-   "29": {
-    "pagi": [
-     "Sandi"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Rizky"
-    ]
-   },
-   "30": {
-    "pagi": [
-     "Rizky"
-    ],
-    "sore": [
-     "Rufli"
-    ],
-    "malam": [
-     "Yanto"
-    ],
-    "libur": [
-     "Sandi"
-    ]
-   }
+   "1": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "2": {"pagi": ["Rufli"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Sandi"]},
+   "3": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "4": {"pagi": ["Rizky", "Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": []},
+   "5": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "6": {"pagi": ["Yanto", "Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": []},
+   "7": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "8": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "9": {"pagi": ["Rizky"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Sandi"]},
+   "10": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "11": {"pagi": ["Yanto", "Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": []},
+   "12": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "13": {"pagi": ["Rufli", "Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": []},
+   "14": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "15": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "16": {"pagi": ["Yanto"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Sandi"]},
+   "17": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "18": {"pagi": ["Rufli", "Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": []},
+   "19": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "20": {"pagi": ["Rizky", "Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": []},
+   "21": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "22": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "23": {"pagi": ["Rufli"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Sandi"]},
+   "24": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "25": {"pagi": ["Rizky", "Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": []},
+   "26": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "27": {"pagi": ["Yanto", "Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": []},
+   "28": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "29": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "30": {"pagi": ["Rizky"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Sandi"]}
+  },
+  "2026-12": {
+   "1": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "2": {"pagi": ["Yanto", "Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": []},
+   "3": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "4": {"pagi": ["Rufli", "Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": []},
+   "5": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "6": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "7": {"pagi": ["Yanto"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Sandi"]},
+   "8": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "9": {"pagi": ["Rufli", "Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": []},
+   "10": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "11": {"pagi": ["Rizky", "Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": []},
+   "12": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "13": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "14": {"pagi": ["Rufli"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Sandi"]},
+   "15": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "16": {"pagi": ["Rizky", "Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": []},
+   "17": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "18": {"pagi": ["Yanto", "Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": []},
+   "19": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "20": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "21": {"pagi": ["Rizky"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Sandi"]},
+   "22": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "23": {"pagi": ["Yanto", "Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": []},
+   "24": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "25": {"pagi": ["Rufli", "Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": []},
+   "26": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]},
+   "27": {"pagi": ["Sandi"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Yanto"]},
+   "28": {"pagi": ["Yanto"], "sore": ["Rizky"], "malam": ["Rufli"], "libur": ["Sandi"]},
+   "29": {"pagi": ["Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": ["Rufli"]},
+   "30": {"pagi": ["Rufli", "Sandi"], "sore": ["Yanto"], "malam": ["Rizky"], "libur": []},
+   "31": {"pagi": ["Sandi"], "sore": ["Rufli"], "malam": ["Yanto"], "libur": ["Rizky"]}
   }
  }
 }
