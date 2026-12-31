@@ -8,7 +8,7 @@ Pemakaian:
 Format xlsx yang dibaca sama dengan jadwal November 2026:
   Sheet1  : baris 1 judul (mis. "... NOVEMBER 2026 ..."), baris 3 tanggal,
             baris 4-7 = PAGI / SORE / MALAM / LIBUR (beberapa nama dipisah enter),
-            blok kiri tgl 1-15 (kolom B-P), blok kanan tgl 16-30/31 (kolom R-AF).
+            blok kiri tgl 1-15 (kolom B-P), blok kanan tgl 16-30/31 (kolom R-AG).
   Pola Waktu : baris 5-25 = jam kerja per shift & hari.
 Bulan yang sudah ada di jadwal.json ditimpa, bulan lain dibiarkan.
 """
@@ -38,7 +38,7 @@ def main(src, dst):
     key = f"{y.group(1)}-{m:02d}"
 
     hari, petugas = {}, []
-    for col in list(range(2, 17)) + list(range(18, 33)):
+    for col in list(range(2, 17)) + list(range(18, 34)):
         tgl = ws.cell(3, col).value
         if not isinstance(tgl, int): continue
         d = {}
@@ -65,7 +65,10 @@ def main(src, dst):
                              key=lambda n: (data.get("petugas", []) + petugas).index(n))
     data["pola"] = pola
     data.setdefault("bulan", {})[key] = hari
-    json.dump(data, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    data["bulan"] = dict(sorted(data["bulan"].items()))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from lanjut_rotasi import tulis
+    tulis(data, dst)
     print(f"OK {key}: {len(hari)} hari, petugas {data['petugas']} -> {dst}")
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
   'use strict';
   var C = window.Core;
   var J = null;
-  var S = { tab: 'hari', tgl: null, sorot: '', bulan: '' };
+  var S = { tab: 'hari', tgl: null, sorot: '', bulan: '', buka: {} };
 
   var $ = function (s) { return document.querySelector(s); };
   var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
@@ -17,6 +17,13 @@
   function jamJadwal(min) {
     if (min >= 1440 + 360) min -= 1440;
     return p2(Math.floor(min / 60)) + ':' + p2(min % 60);
+  }
+  /* kerja 1 · istirahat · kerja 2 (teks dari Pola Waktu) */
+  function dj(v) { return String(v).replace('-', ' – '); }
+  function rinci(po) {
+    var tot = String(po.total).replace('.', ',') + ' jam';
+    if (!po.ist || po.ist === '-') return 'Kerja ' + dj(po.j1) + ' · <b>tanpa istirahat</b> · efektif ' + tot;
+    return 'Kerja ' + dj(po.j1) + ' · <b>Istirahat ' + dj(po.ist) + '</b> · Kerja ' + dj(po.j2) + ' · efektif ' + tot;
   }
   function tag(sh) { return '<span class="tag ' + sh + '">' + sh + '</span>'; }
   function labelBulan(k) { var a = k.split('-'); return C.BULAN[+a[1] - 1] + ' ' + a[0]; }
@@ -63,12 +70,13 @@
       var po = C.pola(J, sh, tgl), s = (h[sh] || []).length ? C.buatShift(J, tgl, sh, h[sh][0]) : null;
       var jalan = adalah && s && s.mulai <= t && t < s.selesai;
       return '<li class="' + (jalan ? 'jalan' : '') + '"><div class="wkt">' + tag(sh) + '<span class="jam-s">' + jamJadwal(po.mulai) + ' – ' + jamJadwal(po.selesai) + '</span></div>' +
-        '<div class="org">' + (h[sh] || []).map(esc).join('<i>·</i>') + '</div>' +
+        '<div class="isi"><div class="org">' + (h[sh] || []).map(esc).join('<i>·</i>') + '</div>' +
+        '<div class="rinci">' + rinci(po) + '</div></div>' +
         '<div class="ket">' + (jalan ? 'Sedang jaga' : '') + '</div></li>';
     }).join('');
     var lib = h.libur || [];
-    rows += '<li class="libur"><div class="wkt"><span class="tag">libur</span></div><div class="org">' +
-      (lib.length ? lib.map(esc).join('<i>·</i>') : '–') + '</div><div class="ket"></div></li>';
+    rows += '<li class="libur"><div class="wkt"><span class="tag">libur</span></div><div class="isi"><div class="org">' +
+      (lib.length ? lib.map(esc).join('<i>·</i>') : '–') + '</div></div><div class="ket"></div></li>';
     $('#papan').innerHTML = rows;
   }
 
@@ -105,9 +113,17 @@
     };
     var rows = Object.keys(hari).map(Number).sort(function (a, b) { return a - b; }).map(function (d) {
       var tgl = bk + '-' + p2(d), dow = C.dowTgl(tgl), v = hari[String(d)];
-      return '<tr id="tgl-' + d + '" class="' + ((dow === 0 || dow === 6) ? 'pekan ' : '') + (tgl === hariIni ? 'kini' : '') + '">' +
-        '<td class="tgl">' + d + '</td><td class="hr">' + C.HARI_PENDEK[dow] + '</td>' +
+      var terbuka = !!S.buka[tgl];
+      var baris = '<tr id="tgl-' + d + '" class="' + ((dow === 0 || dow === 6) ? 'pekan ' : '') + (tgl === hariIni ? 'kini' : '') + '">' +
+        '<td class="tgl"><button type="button" class="tg" data-t="' + tgl + '" aria-expanded="' + terbuka + '" title="Lihat jam kerja &amp; istirahat">' + d + '</button></td><td class="hr">' + C.HARI_PENDEK[dow] + '</td>' +
         cell(v.pagi, 'pagi') + cell(v.sore, 'sore') + cell(v.malam, 'malam') + cell(v.libur, 'libur') + '</tr>';
+      if (terbuka) {
+        baris += '<tr class="detail"><td colspan="6">' + C.SHIFTS.map(function (sh) {
+          var po = C.pola(J, sh, tgl);
+          return '<div class="d-baris">' + tag(sh) + '<span class="d-org">' + ((v[sh] || []).map(esc).join(', ') || '–') + '</span><span class="rinci">' + rinci(po) + '</span></div>';
+        }).join('') + '</td></tr>';
+      }
+      return baris;
     }).join('');
     tb.innerHTML = '<thead><tr><th>Tgl</th><th>Hari</th><th>Pagi</th><th>Sore</th><th>Malam</th><th>Libur</th></tr></thead><tbody>' + rows + '</tbody>';
 
@@ -153,6 +169,13 @@
     $('#f-jadwal').addEventListener('click', function (e) {
       var b = e.target.closest('button[data-n]');
       if (b) { S.sorot = b.getAttribute('data-n'); renderJadwal(); }
+    });
+    $('#tb-jadwal').addEventListener('click', function (e) {
+      var b = e.target.closest('button.tg');
+      if (!b) return;
+      var t = b.getAttribute('data-t');
+      if (S.buka[t]) delete S.buka[t]; else S.buka[t] = true;
+      renderJadwal();
     });
     $('#j-bulan').addEventListener('change', function () { S.bulan = this.value; semua(); });
     document.addEventListener('visibilitychange', function () { if (!document.hidden) semua(); });
